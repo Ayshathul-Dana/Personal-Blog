@@ -1,0 +1,18 @@
+<%- include("partials/header.ejs")  %>
+
+<div class="container post-view">
+  <h1><%= post.title %></h1>
+
+  <% if (post.cover) { %>
+    <img src="<%= post.cover %>" class="img-fluid post-img mb-3" alt="Cover Image">
+  <% } %>
+
+  <p><%= post.content %></p>
+
+  <a href="/edit/<%= post.id %>" class="btn btn-dark">Edit</a>
+  <a href="/delete/<%= post.id %>" class="btn btn-danger"
+     onclick="return confirm('Are you sure you want to delete this post?')">Delete</a>
+  <a href="/" class="btn btn-dark">Back</a>
+</div>
+
+<%- include("partials/footer.ejs")  %>

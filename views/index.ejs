@@ -1,0 +1,35 @@
+<%- include("partials/header.ejs")  %>
+
+   <div class="container blog-page">
+  <h1 class="mb-4">My Blog</h1>
+
+  <a href="/add" class="btn btn-dark mb-3">Add Post</a>
+
+  <% if (posts.length > 0) { %>
+    <div class="row">
+      <% posts.forEach((post) => { %>
+        <div class="col-md-4">
+          <div class="card mb-4 blog-post ">
+            <% if (post.cover) { %>
+              <img src="<%= post.cover %>" class="card-img-top blog-post " alt="Cover Image">
+            <% } %>
+            <div class="card-body blog-post">
+              <h5 class="card-title"><%= post.title %></h5>
+              <p class="card-text"><%= post.content.substring(0, 100) %>...</p>
+              <a href="/post/<%= post.id %>" class="btn btn-light btn-sm">Read More</a>
+            </div>
+          </div>
+        </div>
+      <% }) %>
+    </div>
+  <% } else { %>
+    <p>No posts yet. Click "Add Post" to create one.</p>
+  <% } %>
+</div>
+
+
+
+<%- include("partials/footer.ejs")  %>
+
+
+

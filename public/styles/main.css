@@ -1,0 +1,258 @@
+body {
+  background: rgb(247, 247, 236);
+}
+
+/* header */
+header {
+    padding: 15px;
+    color: black;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    
+}
+.navbar-expand-md {
+    background-color: rgb(90, 152, 152);
+}
+.dropdown-menu {
+    background-color:rgb(90, 152, 152);
+    color: white;
+}
+
+/* contact */
+.contact-card {
+  background-color: rgb(90, 152, 152);
+  margin: 20px auto;
+  padding: 15px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 70rem;
+}
+
+.contact-image {
+  height: 100%;
+  max-height: 30rem;
+  object-fit: cover;
+  width: 100%;
+}
+
+.overlay-text {
+  position: absolute;
+  top: 25px;
+  left: 3rem;
+  color: rgb(15, 14, 14);
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  padding: 10px;
+  border-radius: 10px;
+  max-width: 250px;
+}
+
+
+.overlay-text h1,h4 { 
+  margin-bottom: 15px;
+}
+
+.overlay-text p {
+  margin: 8px 0;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.overlay-text i {
+  font-size: 1.5rem;
+}
+
+.contact {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.contact input,
+.contact textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+  width: 100%;
+}
+
+.contact textarea {
+  min-height: 120px;
+}
+
+.contact button {
+  padding: 10px;
+  background-color: #000000;
+  color: white;
+  border: none;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.contact button:hover {
+  background-color: #a6aca7;
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  .overlay-text {
+   position: absolute; /* keep it over the image */
+    bottom: 10px; /* adjust placement */
+    top: 25px;
+    left: 3rem;
+    max-width: calc(100% - 20px);
+    font-size: 13px; 
+  }
+  .contact-card {
+    margin: 10px;
+    padding: 10px;
+  }
+}
+
+
+ /* About Me */
+ .aboutme {
+  background-color: rgb(90, 152, 152);
+    width: 100%;
+    max-width: 69rem;
+    height: 100%;
+    max-height:90rem ;
+    padding: 3rem;
+    margin: 50px auto;
+    display: flex;
+    text-align: justify;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+
+
+    img {
+      width: 150px;
+      border-radius: 50%;
+      margin-top: -30px;
+    }
+
+    h1 {
+        text-align: center;
+    }
+ }
+    
+
+/* Portfolio */
+ .porfolioheader {
+  background-color: #5a9898;
+  text-align: center;
+  padding: 2rem 1rem;
+  width: 100%;
+  max-width: 70rem; /* limits maximum width on large screens */
+  margin: 50px auto;
+  border-radius: 30px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  box-sizing: border-box; 
+ }
+
+  #Portfolio img {
+      width: 150px;
+      border-radius: 50%;
+     
+     } 
+ 
+    section {
+      font-family: Georgia, 'Times New Roman', Times, serif;  
+      padding: 3rem 1rem;
+    }
+
+    #skills .row {
+       background: #5a9898;;
+       margin: 5px 0;
+       text-align: center;
+       padding: 10px;
+       border-radius:8px;
+    }
+
+    #projects .card-body {
+       background-color: #5a9898;
+       border-radius: 6px;
+    }
+
+
+    /* index(home) */
+    .blog-page {
+      background-color:#5a9898;
+      padding: 3rem;
+      margin: 50px auto;
+      border-radius: 3rem;
+      text-align: center;
+      font-family: Georgia, 'Times New Roman', Times, serif;
+
+      .blog-post {
+         border-radius: 2rem;
+         background-color:black;
+         color: white;
+      }
+    }
+
+   /*  add-blog-form */
+   .add-post {
+    background-color:#5a9898;
+    color: black;
+    padding: 3rem;
+    margin: 50px auto;
+    border-radius: 3rem;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    box-sizing: border-box; 
+
+  input , textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    width: 100%;
+    }
+    .btn {
+      width: 50%;
+      display: block;
+      margin: 0 auto;
+    }
+  }
+
+ /*  post-view */
+ .post-view {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+
+    h1 {
+      font-size: 4rem;
+    }
+
+    p {
+      font-size: 2rem;
+    }
+
+.post-img {
+    width: 100%;
+    max-width: 70rem;
+    margin: 70px auto;
+    border-radius: 30px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    box-sizing: border-box; 
+  }
+ }
+
+
+    footer {
+      background-color: #5a9898;
+      padding: 0.5rem;
+      max-width: 70rem; /* limits maximum width on large screens */
+      margin: 50px auto;
+      border-radius: 30px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      font-family: Georgia, 'Times New Roman', Times, serif;
+      box-sizing: border-box;
+      margin: 0 auto 0 auto;
+    }

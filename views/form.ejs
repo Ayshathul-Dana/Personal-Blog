@@ -1,0 +1,28 @@
+<%- include("partials/header.ejs")  %>
+
+
+<div class="container add-post">
+<form action="<%= action %>" method="POST" enctype="multipart/form-data">
+  <div class="mb-3">
+    <label>Title</label>
+    <input type="text" name="title" value="<%= post ? post.title : '' %>" required>
+  </div>
+
+  <div class="mb-3">
+    <label>Content</label>
+    <textarea name="content" required><%= post ? post.content : '' %></textarea>
+  </div>
+
+  <div class="mb-3">
+    <label>Cover Image</label>
+    <input type="file" name="cover">
+    <% if (post && post.cover) { %>
+      <img src="<%= post.cover %>" width="100">
+    <% } %>
+  </div>
+
+  <button type="submit" class="btn  btn-dark">Save</button>
+</form>
+</div>
+
+<%- include("partials/footer.ejs")  %>
